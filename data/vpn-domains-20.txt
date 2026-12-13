@@ -35,3 +35,4 @@ waa-pa.clients6.google.com
 windsurf.com
 wireshark.org
 xyz.com
+zerotier.com
